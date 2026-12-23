@@ -82,7 +82,7 @@ six==1.16.0
     # via
     #   asttokens
     #   python-dateutil
-sqlparse==0.5.1
+sqlparse==0.6.1
     # via django
 stack-data==0.6.3
     # via ipython

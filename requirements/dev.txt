@@ -141,7 +141,7 @@ six==1.16.0
     #   -r requirements/base.txt
     #   asttokens
     #   python-dateutil
-sqlparse==0.5.1
+sqlparse==0.6.1
     # via
     #   -r requirements/base.txt
     #   django
